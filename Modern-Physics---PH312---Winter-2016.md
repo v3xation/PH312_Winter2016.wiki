@@ -11,7 +11,7 @@ Assignments can be found on Dr. Moeck's site: [http://web.pdx.edu/~pmoeck/modern
 
 **Emailed homework will be graded but will not be printed out.**
 
-***Emailed homework shall have a formatted subject line: PH312 HW\<number> \<name> (eg. PH312 HW1 Chris Halseth)***
+***Emailed homework shall have a formatted subject line: PH312 HW\<number> \<your name> (eg. PH312 HW1 Chris Halseth)***
 
 ## Guidelines
 1. Assignments will be turned in during class or emailed to me no later than one hour after class on the day the assignment is due.
