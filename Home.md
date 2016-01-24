@@ -3,7 +3,7 @@
 ---
 **TA:** Chris Halseth  
 **Email:** halseth@pdx.edu  
-**Office hour:** 1200-1300 Monday SRTC 170
+**Office hour:** 1300-1400 Monday SRTC 170
 ***
 This site is where the weekly homework solutions will be posted. Solutions will be posted one hour after lecture on the day the assignment is due.
 
