@@ -30,7 +30,7 @@ Assignments can be found on Dr. Moeck's site: [http://web.pdx.edu/~pmoeck/modern
 | Homework 2    | [HW2 Solution](https://github.com/v3xation/PH312_Winter2016/raw/master/ModernPhysics2-HW2-Solution-Winter2016.pdf)    | 
 | Homework 3    | None          | 
 | Homework 4    |[HW4 Solution](https://github.com/v3xation/PH312_Winter2016/raw/master/ModernPhysics2-HW4-Solution-Winter2016.pdf)    | 
-| Homework 5    | Unavailable   | 
+| Homework 5    |[HW5 Solution](https://github.com/v3xation/PH312_Winter2016/raw/master/ModernPhysics2-HW5-Solution-Winter2016.pdf)    | 
 | Homework 6    | Unavailable   | 
 | Homework 7    | Unavailable   | 
 | Homework 8    | Unavailable   | 
